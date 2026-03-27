@@ -1,0 +1,74 @@
+[
+  {
+    "id": "jne",
+    "name": "JNE",
+    "logo": "/logos/jne.png",
+    "rating": 4.5,
+    "services": [
+      {
+        "serviceType": "reguler",
+        "basePricePerKg": 9000,
+        "estimatedDays": "2-3 days",
+        "discountPercent": 0
+      },
+      {
+        "serviceType": "lite",
+        "basePricePerKg": 8000,
+        "estimatedDays": "3-5 days",
+        "discountPercent": 10
+      },
+      {
+        "serviceType": "cargo",
+        "basePricePerKg": 6000,
+        "estimatedDays": "5-7 days",
+        "discountPercent": 0
+      }
+    ]
+  },
+  {
+    "id": "jnt",
+    "name": "J&T",
+    "logo": "/logos/jnt.png",
+    "rating": 4.3,
+    "services": [
+      {
+        "serviceType": "reguler",
+        "basePricePerKg": 8500,
+        "estimatedDays": "2-3 days",
+        "discountPercent": 5
+      },
+      {
+        "serviceType": "same_day",
+        "basePricePerKg": 25000,
+        "estimatedDays": "1 day",
+        "discountPercent": 0
+      }
+    ]
+  },
+  {
+    "id": "sicepat",
+    "name": "SiCepat",
+    "logo": "/logos/sicepat.png",
+    "rating": 4.4,
+    "services": [
+      {
+        "serviceType": "reguler",
+        "basePricePerKg": 8800,
+        "estimatedDays": "2-3 days",
+        "discountPercent": 0
+      },
+      {
+        "serviceType": "same_day",
+        "basePricePerKg": 23000,
+        "estimatedDays": "1 day",
+        "discountPercent": 15
+      },
+      {
+        "serviceType": "cargo",
+        "basePricePerKg": 5500,
+        "estimatedDays": "4-6 days",
+        "discountPercent": 0
+      }
+    ]
+  }
+]
